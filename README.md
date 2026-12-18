@@ -1,6 +1,5 @@
 
-
-\<!-- PORTFOLIO {   "title": "CashFly",   "summary": "AI-powered financial management and investment platform connecting business owners with investors. Combines web technologies and Java-based development with company management, multi-currency treasury operations, cashflow forecasting, OCR document processing, investment tracking, and AI-powered financial assistance.",   "image": "ADD_YOUR_PROJECT_POSTER_URL",   "tags": ["FinTech", "Java", "Maven", "Symfony", "PHP", "Full-Stack Development", "AI Integration", "Financial Management", "OCR", "MySQL", "Team Project", "ESPRIT"],   "role": "Web & Java Development",   "team": true,   "demo": null,   "featured": true,   "status": "completed" } -->
+<!-- PORTFOLIO {   "title": "CashFly",   "summary": "AI-powered financial management and investment platform connecting business owners with investors. Combines web technologies and Java-based development with company management, multi-currency treasury operations, cashflow forecasting, OCR document processing, investment tracking, and AI-powered financial assistance.",   "image": "ADD_YOUR_PROJECT_POSTER_URL",   "tags": ["FinTech", "Java", "Maven", "Symfony", "PHP", "Full-Stack Development", "AI Integration", "Financial Management", "OCR", "MySQL", "Team Project", "ESPRIT"],   "role": "Web & Java Development",   "team": true,   "demo": null,   "featured": true,   "status": "completed" } -->
 
 # CashFly
 
